@@ -1,0 +1,12 @@
+{
+  "name": "correctore",
+  "owner": { "name": "elkojo", "url": "https://github.com/elkojo" },
+  "metadata": { "description": "Correctore, a proofreading plugin for Claude Code." },
+  "plugins": [
+    {
+      "name": "correctore",
+      "source": "./",
+      "description": "Proofreads and polishes text in any language while keeping the author's language, tone and meaning."
+    }
+  ]
+}

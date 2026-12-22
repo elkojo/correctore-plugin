@@ -1,0 +1,10 @@
+{
+  "name": "correctore",
+  "version": "0.1.0",
+  "description": "Proofreads and polishes text in any language while keeping the author's language, tone and meaning. Runs only when asked.",
+  "author": { "name": "elkojo", "url": "https://github.com/elkojo" },
+  "homepage": "https://github.com/elkojo/correctore-plugin",
+  "repository": "https://github.com/elkojo/correctore-plugin",
+  "license": "Apache-2.0",
+  "keywords": ["proofreading", "grammar", "editing", "writing", "czech", "korektura"]
+}
