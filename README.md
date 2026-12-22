@@ -20,6 +20,14 @@ It is meant to run only when you ask for it, not for general writing or translat
 
 ## Install
 
+### Claude desktop app
+
+Download [correctore.plugin](https://github.com/elkojo/correctore-plugin/releases/latest/download/correctore.plugin)
+and upload it under **Plugins → Add → Upload plugin**. If the app does not accept the
+`.plugin` extension, rename the file to `correctore.zip`. To update, repeat with the new version.
+
+### Claude Code
+
 In [Claude Code](https://claude.com/claude-code):
 
 ```

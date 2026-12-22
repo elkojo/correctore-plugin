@@ -3,6 +3,29 @@
 Correctore opraví a uhladí tvůj text v jakémkoli jazyce: pravopis, gramatiku, interpunkci i
 plynulost. Zachová jazyk, tón a význam a nikdy nepřekládá.
 
+## Aplikace Claude: instalace jedním kliknutím
+
+Nejjednodušší cesta, bez příkazů.
+
+1. Otevři v aplikaci Claude na počítači nový chat a napiš:
+
+   > Zabal plugin z https://github.com/elkojo/correctore-plugin do souboru `correctore.plugin`
+   > a pošli mi ho sem.
+
+2. Na kartě souboru v chatu klikni na tlačítko pro přidání (**Add**). Karta pak ukáže, že je
+   plugin uložený.
+3. Napiš `/`, vyber Correctore a vlož text.
+
+**Bez balení v chatu, nebo když se tlačítko neukáže:** stáhni hotový soubor
+[correctore.plugin](https://github.com/elkojo/correctore-plugin/releases/latest/download/correctore.plugin)
+z poslední verze a nahraj ho přes **Plugins → Add → Upload plugin**. Pokud aplikace příponu
+`.plugin` nepřijme, přejmenuj soubor na `correctore.zip`.
+
+**Aktualizace:** nepočítej s automatickou; pro novou verzi postup zopakuj.
+
+**Jak soubor vzniká:** `.plugin` je obyčejný ZIP, který má `.claude-plugin/plugin.json` přímo
+v kořeni, ne v podsložce. Vytvoří ho `scripts/build-plugin.sh`.
+
 ## Claude Code
 
 ```
